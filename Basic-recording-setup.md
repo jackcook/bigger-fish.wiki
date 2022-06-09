@@ -91,7 +91,7 @@ python record_data.py --browser tor_browser --tor_browser_path <path> --tor_onio
 
 3. Go to [this page](https://commondatastorage.googleapis.com/chromium-browser-snapshots/index.html) and look for your version. On Linux, enter the Linux_x64 folder and use the prefix in the URL to narrow down the search to your base position. You may need to take an earlier base position.
 
-4. Download the chrome and chromedriver zip files, place them into a folder, and then pass to the `record_data.py` script.
+4. Download the chrome and chromedriver zip files, place them into a folder, and then pass the folder with the `--chrome_binary_path` argument
 
 ## Setting up SMS notifications
 
