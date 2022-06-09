@@ -85,7 +85,13 @@ python record_data.py --browser tor_browser --tor_browser_path <path> --tor_onio
 
 ## Using older versions of Chrome
 
-Coming soon
+1. Go to the [Chrome Releases feed](https://chromereleases.googleblog.com) and search for the version of Chrome you need. Look for an exact version number, such as *98.0.4758.107*.
+
+2. Go to [this page](https://omahaproxy.appspot.com) and look up the version number you found in step 1. Save the branch base position, such as *950365*.
+
+3. Go to [this page](https://commondatastorage.googleapis.com/chromium-browser-snapshots/index.html) and look for your version. On Linux, enter the Linux_x64 folder and use the prefix in the URL to narrow down the search to your base position. You may need to take an earlier base position.
+
+4. Download the chrome and chromedriver zip files, place them into a folder, and then pass to the `record_data.py` script.
 
 ## Setting up SMS notifications
 
