@@ -79,11 +79,11 @@ python record_data.py --browser tor_browser --tor_browser_path <path> --tor_onio
 
 4. Once the experiment has started, you can safely close Tor and shut down the host computer.
 
-### Using older versions of Chrome
+## Using older versions of Chrome
 
 Coming soon
 
-### Setting up SMS notifications
+## Setting up SMS notifications
 
 If you add a `twilio.json` file to the project folder, you will get SMS notifications as your experiments run. Use the `twilio_interval` parameter to make these updates more/less frequent. The file should look something like this:
 
