@@ -1,5 +1,3 @@
-# Basic recording examples
-
 Let’s start by recording one 5-second trace of [google.com](google.com).
 
 ```
