@@ -17,7 +17,7 @@ To change the browser, you can update the `browser` parameter to one of the foll
 - `safari`
 - `links` ([Links](https://en.wikipedia.org/wiki/Links_(web_browser)))
 - `remote` (more details)
-- `tor_browser` (more details)
+- `tor_browser` ([more details](https://github.com/jackcook/bigger-fish/wiki/Basic-recording-setup#using-older-versions-of-chrome))
 
 For the `sites_list` parameter, you can pass one of the following arguments:
 - `open_world`: Collects traces on each of our 5,000 open-world sites
