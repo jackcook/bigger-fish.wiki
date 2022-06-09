@@ -24,6 +24,10 @@ For the `sites_list` parameter, you can pass one of the following arguments:
 - `alexaN`: Collects traces from each of the top N sites, according to Alexa in July 2021 (see Appendix A in our paper for the list)
 - `example1.com,example2.com`: Comma-separated list of your own domain names
 
+## Adding countermeasures
+
+You can enable countermeasures on any Chrome experiment by setting `--enable_cache_countermeasure true` and/or `--enable_interrupts_countermeasure true`
+
 ## Tor Browser experiments
 
 If you're planning to run experiments with Tor, keep reading. This is only supported on Linux. Please note that you don't need to use this guide if you're not using the `javascript` attacker. Things get tricky when you use Tor with the `javascript` attacker because by default, the Tor Browser can't access `localhost` or `127.0.0.1`, which we typically use to load the Snoopy attacker.
